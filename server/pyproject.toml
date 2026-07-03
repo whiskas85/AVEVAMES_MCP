@@ -1,0 +1,23 @@
+[project]
+name = "mes-mcp"
+version = "0.1.0"
+description = "MCP server exposing the AVEVA MES Web API V3 (REST) to LLM tools"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.2.0",
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+mes-mcp = "mes_mcp.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"mes_mcp.reference_data" = ["*.json"]

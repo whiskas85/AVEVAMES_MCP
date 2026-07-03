@@ -1,0 +1,21 @@
+# AVEVA's proprietary installation docs (PDFs/CHMs) - not ours to redistribute.
+Docs/
+
+# Generated from Docs/ by scripts/extract_webapi_reference.py - contains
+# verbatim excerpts of AVEVA's copyrighted API documentation.
+server/src/mes_mcp/reference_data/*.json
+
+# Secrets
+.env
+server/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Local tool config
+.claude/
