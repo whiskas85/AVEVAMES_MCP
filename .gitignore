@@ -9,6 +9,9 @@ server/src/mes_mcp/reference_data/*.json
 .env
 server/.env
 
+# AVEVA's proprietary AIM registration tooling (DLLs + script copied from the install media)
+private/
+
 # Python
 __pycache__/
 *.pyc
